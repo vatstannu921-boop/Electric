@@ -1,0 +1,559 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.inner {
+    width: 80%;
+    margin: 0 auto;
+    /* background-color: yellow;     */
+}
+
+html {
+    font-size: 20px;
+}
+
+/* main starts here */
+
+.main {
+    height: 70vh;
+    width: 100%;
+    background-image: url("../images/banner-bg.png");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav {
+    width: 100%;
+    padding: 15px;
+    background-color: #f9b116;
+}
+
+.head-1 {
+    width: 25%;
+    font-size: 20px;
+    color: white;
+    /* background-color: red; */
+    float: left;
+}
+
+.head-2 {
+    width: 68%;
+    float: right;
+    margin-top: 12px;
+    /* background-color: pink; */
+}
+
+.head-2 ul li {
+    float: left;
+    list-style-type: none;
+    /* background-color: red; */
+}
+
+
+.head-2 ul li a {
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.head-2 ul li a:hover {
+    color: black;
+}
+
+.bars {
+    display: none;
+}
+
+
+.banner {
+    width: 50%;
+    text-align: center;
+    /* background-color: blue; */
+    margin: 0 auto;
+}
+
+.banner h2 {
+    color: white;
+    margin-top: 90px;
+    margin-bottom: 30px;
+    font-size: 60px;
+}
+
+.banner h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.banner button {
+    width: 160px;
+    padding: 15px;
+    border: none;
+    color: white;
+    background-color: #f9b116;
+    border-radius: 5px;
+}
+
+.banner button:hover {
+    background-color: white;
+    color: black;
+}
+
+.bottom-1 {
+    width: 80%;
+    margin-top: 30px;
+    text-align: center;
+    /* background-color: pink; */
+}
+
+.btom-2 {
+    float: left;
+    /* width: 50px; */
+    /* padding: 5px; */
+    /* background-color: red; */
+}
+
+.btom-2 button {
+    width: 50px;
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    background-color: #f9b116;
+}
+
+.btom-2 button:hover {
+    background-color: black;
+    color: white;
+}
+
+
+
+.btom-3 {
+    float: right;
+    /* width: 50px; */
+    /* background-color: blue; */
+}
+
+.btom-3 button {
+    width: 50px;
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    background-color: #f9b116;
+}
+
+.btom-3 button:hover {
+    background-color: white;
+    color: black;
+}
+
+
+/* .main .btn-1{
+   width: 40px;
+   padding: 10px;
+   float: left;
+   background-color: #f9b116;
+}
+
+.main .btn-1 .fa{
+    font-size: 40px;
+} */
+
+
+/* main ends here */
+
+
+/* third section starts here */
+
+
+.third {
+    text-align: center;
+    margin-bottom: 100px;
+    margin-top: 80px;
+}
+
+.third h2 {
+    font-size: 60px;
+    margin-bottom: 70px;
+}
+
+.third-left {
+    width: 48%;
+    float: left;
+    text-align: left;
+    /* background-color: #f9b116; */
+}
+
+.third-left h3 {
+    margin-top: 60px;
+    font-size: 30px;
+}
+
+
+.third p {
+    margin-top: 40px;
+    font-size: 16px;
+}
+
+.third button {
+    background-color: #f9b116;
+    color: white;
+    width: 140px;
+    margin-top: 70px;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    transition: 1s;
+}
+
+
+.third button:hover {
+    background-color: black;
+}
+
+.third-right {
+    width: 50%;
+    /* height: 200px; */
+    float: right;
+    /* background-image: url("../images/about-img.png"); */
+}
+
+.third-right img {
+    width: 100%;
+    background-color: cover;
+}
+
+/* third ends here */
+
+
+
+
+/* footer starts here */
+
+footer {
+    width: 100%;
+    background-color: #252525;
+}
+
+.ftr {
+    /* background-color: pink; */
+    padding-top: 60px;
+    color: white;
+    padding-bottom: 60px;
+}
+
+
+.ftr-left {
+    width: 25%;
+    float: left;
+    /* background-color: red; */
+
+}
+
+.ftr h3 {
+    margin-bottom: 20px;
+}
+
+.ftr-left ul li {
+    padding: 2px;
+    list-style-type: none;
+}
+
+.ftr-left ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.ftr-left ul li a:hover {
+    color: #f9b116;
+}
+
+.ftr-middle {
+    width: 23%;
+    float: left;
+    margin-left: 20px;
+}
+
+.ftr-middle p {
+    color: white;
+}
+
+.bars-1 {
+    padding-top: 20px;
+}
+
+.bars-1 .fa {
+    padding: 7px;
+    color: white;
+    font-size: 25px;
+}
+
+.bars-1 .fa:hover {
+    color: #f9b116;
+}
+
+.ftr-right {
+    float: left;
+    margin-left: 100px;
+}
+
+.ftr-right input {
+    padding: 15px;
+    width: 300px;
+    margin-bottom: 20px;
+    color: white;
+    border: 1px solid grey;
+    background-color: #252525;
+}
+
+
+.ftr-right button {
+    padding: 15px;
+    width: 180px;
+    border: none;
+    background-color: #f9b116;
+    border-radius: 5px;
+}
+
+
+.ftr-right button:hover {
+    background-color: white;
+    color: black;
+}
+
+
+
+
+
+
+
+@media only screen and (max-width:1200px){
+
+     html {
+        font-size: 20px;
+    }
+
+    .inner {
+        width: 90%;
+        /* background-color: aqua; */
+    }
+
+    .head {
+        /* background-color: blue; */
+    }
+
+    .head-1 {
+        width: 20%;
+        /* background-color: pink; */
+    }
+
+    .head-1 h1 {
+        font-size: 1rem;
+        /* background-color: red; */
+    }
+
+    .head-2 {
+        width: 75%;
+        margin-top: 0;
+        /* background-color:brown; */
+    }
+
+    .head-first {
+        float: right;
+    }
+
+    .head-2 ul li a {
+        width: 100%;
+        /* background-color: blue; */
+        padding: 15px;
+    }
+
+    .bars {
+        /* display: none; */
+    }
+
+    .banner {
+        margin-top: 40px;
+        width: 70%;
+    }
+
+    .banner h2 {
+        font-size: 2.2rem;
+    }
+
+    .banner h3 {
+        margin-top: 40px;
+        font-size: 0.6rem;
+    }
+
+    .banner button {
+        font-size: 0.5rem;
+    }
+}
+
+
+
+@media only screen and (max-width:992px) {
+
+
+    html {
+        font-size: 20px;
+    }
+
+    .inner {
+        width: 95%;
+    }
+
+
+    .head-1 {
+        width: 30%;
+        /* background-color: red; */
+    }
+
+    .head-1 h1 {
+        /* padding-top: 15px; */
+        font-size: 1rem;
+        /* background-color:red; */
+    }
+
+    .head-2 {
+        width: 65%;
+        /* background-color: pink; */
+    }
+
+    .head-2 ul li a {
+
+        padding-left: 10px;
+        /* width: 100%; */
+    }
+
+
+    .banner {
+        padding-top: 60px;
+        width: 60%;
+    }
+
+    .banner h2 {
+        margin-top: 20px;
+        font-size: 1.8rem;
+    }
+
+    .banner h3 {
+        margin-top: 10px;
+        font-size: 0.9rem;
+    }
+
+    .banner button {
+        font-size: 0.8rem;
+    }
+
+    .ftr-left {
+        width: 100%;
+    }
+
+    .ftr-left ul {
+        margin-bottom: 2rem;
+        width: 100%;
+        /* background-color: blue; */
+    }
+
+    .ftr-middle {
+        width: 60%;
+        margin-left: 0;
+        /* padding-top: 20px; */
+        float: none;
+        margin-bottom: 2rem;
+    }
+
+    .ftr-right {
+        width: 100%;
+        /* background-color: pink; */
+        float: none;
+        margin-left: 0;
+    }
+
+    .ftr-right input {
+        width: 80%;
+        padding: 0.8rem;
+    }
+
+}
+
+
+
+@media only screen and (max-width:768px) {
+    
+    .inner{
+        width: 85%;
+    }
+    .head-1 {
+        width: 40%;
+    }
+
+    .head-1 h1 {
+        font-size: 1.5rem;
+        /* background-color: blue; */
+        padding-top: 8px;
+    }
+
+    .head-2 {
+        display: none;
+
+    }
+
+    .bars {
+        display: block;
+        float: right;
+        color: grey;
+        padding: 15px;
+        font-size: 1.5rem;
+        /* border: 1px solid grey; */
+    }
+
+    .third h2{
+        width: 100%;
+        font-size: 2rem;
+    }
+
+   
+    .third-left {
+        width: 100%;
+        text-align: center;
+    }
+
+    .third h3{
+        margin-top: 0;
+    }
+    
+    .third-left button{
+        margin-top: 20px;
+    }
+
+    .third-right{
+        width: 100%;
+        margin-top: 30px;
+    }
+}
+
+
+
+@media only screen and (max-width:480px){
+    .bottom-1{
+        width: 30%;
+    }
+}
+
+

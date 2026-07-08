@@ -1,0 +1,1377 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.inner {
+    width: 80%;
+    margin: 0 auto;
+    /* background-color: yellow;     */
+}
+
+html {
+    font-size: 20px;
+}
+
+/* main starts here */
+
+.main {
+    height: 70vh;
+    width: 100%;
+    background-image: url("../images/banner-bg.png");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav {
+    width: 100%;
+    padding: 15px;
+    background-color: #f9b116;
+}
+
+.head-1 {
+    width: 25%;
+    font-size: 20px;
+    color: white;
+    /* background-color: red; */
+    float: left;
+}
+
+.head-2 {
+    width: 68%;
+    float: right;
+    margin-top: 12px;
+    /* background-color: pink; */
+}
+
+.head-2 ul li {
+    float: left;
+    list-style-type: none;
+    /* background-color: red; */
+}
+
+
+.head-2 ul li a {
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.head-2 ul li a:hover {
+    color: black;
+}
+
+.bars {
+    display: none;
+}
+
+
+.banner {
+    width: 50%;
+    text-align: center;
+    /* background-color: blue; */
+    margin: 0 auto;
+}
+
+.banner h2 {
+    color: white;
+    margin-top: 90px;
+    margin-bottom: 30px;
+    font-size: 60px;
+}
+
+.banner h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.banner button {
+    width: 160px;
+    padding: 15px;
+    border: none;
+    color: white;
+    background-color: #f9b116;
+    border-radius: 5px;
+}
+
+.banner button:hover {
+    background-color: white;
+    color: black;
+}
+
+.bottom-1 {
+    width: 80%;
+    margin-top: 30px;
+    text-align: center;
+    /* background-color: pink; */
+}
+
+.btom-2 {
+    float: left;
+    /* width: 50px; */
+    /* padding: 5px; */
+    /* background-color: red; */
+}
+
+.btom-2 button {
+    width: 50px;
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    background-color: #f9b116;
+}
+
+.btom-2 button:hover {
+    background-color: black;
+    color: white;
+}
+
+
+
+.btom-3 {
+    float: right;
+    /* width: 50px; */
+    /* background-color: blue; */
+}
+
+.btom-3 button {
+    width: 50px;
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    background-color: #f9b116;
+}
+
+.btom-3 button:hover {
+    background-color: white;
+    color: black;
+}
+
+
+/* .main .btn-1{
+   width: 40px;
+   padding: 10px;
+   float: left;
+   background-color: #f9b116;
+}
+
+.main .btn-1 .fa{
+    font-size: 40px;
+} */
+
+
+/* main ends here */
+
+
+/* second starts here */
+
+.second {
+    margin-top: 60px;
+    /* font-size: 35px; */
+    text-align: center;
+    margin-bottom: 100px;
+    /* background-color: red; */
+}
+
+.second h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.box-1_first {
+    /* background-color: red; */
+}
+
+/* .box-1_2{
+    width: 22%;
+
+    background-color:blue;
+} */
+
+.box-1 {
+    width: 24%;
+    float: left;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    margin-left: 10px;
+    border-radius: 10px;
+
+    /* background-color:pink; */
+
+}
+
+.box-1_first:hover {
+    transform: translatey(25px);
+    background-color: black;
+}
+
+.box-1_first {
+    width: 100%;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #f9b116;
+    transition: all 1s;
+
+}
+
+.box-1_second {
+    width: 100%;
+    height: 20px;
+}
+
+.box-1_second button {
+    margin-top: 50px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 140px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.top {
+    width: 100%;
+    /* background-color: blue; */
+}
+
+.top .fa {
+    padding-top: 20px;
+    font-size: 50px;
+    margin-bottom: 25px;
+}
+
+.middle h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.bottom h4 {
+    font-size: 18px;
+    /* padding-bottom: 20px; */
+    margin-bottom: 30px;
+}
+
+/* .box-1_2{
+    text-align: ;
+} */
+
+
+.box-2 {
+    width: 24%;
+    float: left;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    margin-top: 25px;
+    margin-left: 10px;
+    border-radius: 10px;
+    /* background-color: black; */
+}
+
+
+
+
+
+.box-2_first {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: black;
+    transition: 1s;
+    /* transition: all 1s; */
+
+}
+
+.box-2_first:hover {
+    transform: translatey(-25px);
+    background-color: #f9b116;
+}
+
+
+.box-2_second {
+    width: 100%;
+    /* height: 20px; */
+}
+
+.box-2_second button {
+    margin-top: 40px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 140px;
+    background-color: #f9b116;
+    color: white;
+    cursor: pointer;
+}
+
+.box-2_second button:hover {
+    background-color: black;
+}
+
+.box-3 {
+    width: 24%;
+    float: left;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    margin-left: 10px;
+    border-radius: 10px;
+    /* background-color: red; */
+}
+
+.box-3_first:hover {
+    transform: translatey(25px);
+    background-color: black;
+}
+
+.box-3_first {
+    width: 100%;
+    border-radius: 10px;
+    padding: 15px;
+    /* height: 300px; */
+    background-color: #f9b116;
+    transition: all 1s;
+
+}
+
+.box-3_second {
+    width: 100%;
+    /* height: 20px; */
+    /* background-color: pink; */
+}
+
+.box-3_second button {
+    margin-top: 50px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 140px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+
+.box-4 {
+    width: 24%;
+    float: right;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    border-radius: 10px;
+}
+
+.box-4_first:hover {
+    transform: translatey(25px);
+    background-color: black;
+}
+
+.box-4_first {
+    width: 100%;
+    border-radius: 10px;
+    padding: 15px;
+    /* height: 300px; */
+    background-color: #f9b116;
+    transition: all 1s;
+
+}
+
+.box-4_second {
+    width: 100%;
+    /* height: 20px; */
+}
+
+.box-4_second button {
+    margin-top: 50px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 140px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+/* second section ends here */
+
+
+/* third section starts here */
+
+
+.third {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.third h2 {
+    font-size: 60px;
+    margin-bottom: 70px;
+}
+
+.third-left {
+    width: 48%;
+    float: left;
+    text-align: left;
+    /* background-color: #f9b116; */
+}
+
+.third-left h3 {
+    margin-top: 60px;
+    font-size: 30px;
+}
+
+
+.third p {
+    margin-top: 40px;
+    font-size: 16px;
+}
+
+.third button {
+    background-color: #f9b116;
+    color: white;
+    width: 140px;
+    margin-top: 70px;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    transition: 1s;
+}
+
+
+.third button:hover {
+    background-color: black;
+}
+
+.third-right {
+    width: 50%;
+    /* height: 200px; */
+    float: right;
+    /* background-image: url("../images/about-img.png"); */
+}
+
+.third-right img {
+    width: 100%;
+    background-color: cover;
+}
+
+/* third ends here */
+
+
+
+/* fourth starts here */
+
+
+
+.fourth {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+.fourth h2 {
+    font-size: 50px;
+    margin-bottom: 25px;
+}
+
+.fourth h5 {
+    margin-bottom: 50px;
+}
+
+.fourth-main {
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.fourth-left {
+    width: 25%;
+    /* background-color: yellow; */
+    float: left;
+}
+
+.btn {
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 20px;
+    /* background-color: blue; */
+}
+
+.btn-left {
+    float: left;
+    text-align: center;
+    width: 40px;
+}
+
+.btn button {
+    background-color: #f9b116;
+    color: white;
+    font-size: 20px;
+    border: none;
+    padding: 15px;
+    width: 50px;
+}
+
+.btn-right {
+    float: right;
+    text-align: center;
+    width: 40px;
+}
+
+.btn button {
+    background-color: #f9b116;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 50px;
+}
+
+.fourth-right {
+    width: 70%;
+    text-align: left;
+    float: right;
+    /* background-color: red; */
+}
+
+.fourth h6 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.fourth p {
+    font-size: 16px;
+}
+
+
+/* fourth ends here */
+
+/* fifth starts here */
+
+
+
+.fifth {
+    background-image: url("../images/shop-bg.png");
+    color: white;
+    padding: 60px;
+    margin-top: 40px;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.fifth-1 {
+    width: 100%;
+    /* background-color: red; */
+}
+
+
+
+.fifth h2 {
+    /* padding-top: 40x; */
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+
+.fifth h4 {
+    font-size: 16px;
+}
+
+.fifth-2 {
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 30px;
+    text-align: center;
+    /* background-color: blue; */
+}
+
+.btn-2 {
+    width: 35%;
+    margin: 0 auto;
+    text-align: center;
+    /* background-color: blue; */
+    /* margin-top: 30px; */
+    margin-bottom: 30px;
+}
+
+
+
+.btn-2_left {
+    float: left;
+}
+
+
+.btn-2_left button {
+    background-color: #f9b116;
+    border: none;
+    width: 160px;
+    padding: 15px;
+    color: white;
+    border-radius: 5px;
+}
+
+.btn-2_left button:hover {
+    background-color: white;
+    color: black;
+}
+
+
+
+.btn-2_right {
+    float: right;
+}
+
+.btn-2_right button {
+    background-color: white;
+    border: none;
+    width: 160px;
+    padding: 15px;
+    color: black;
+    border-radius: 5px;
+}
+
+
+/* fifth ends here */
+
+
+/* six starts here */
+
+.six-left {
+    width: 70%;
+    /* height: 200px; */
+    margin-left: 80px;
+    margin: 0 auto;
+    /* background-color: red; */
+    margin-bottom: 70px;
+}
+
+.six-left h2 {
+    margin-bottom: 40px;
+}
+
+form {
+    width: 100%;
+    /* background-color: blue; */
+}
+
+
+
+
+.six-top input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid grey;
+    margin-bottom: 13px;
+}
+
+textarea {
+    padding: 10px;
+    border: 1px solid grey;
+    width: 100%;
+}
+
+
+.six-left button {
+    width: 150px;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #f9b116;
+    color: white;
+    transition: 1s;
+}
+
+
+.six-left button:hover {
+    background-color: black;
+}
+
+/* six ends here */
+
+
+
+/* footer starts here */
+
+footer {
+    width: 100%;
+    background-color: #252525;
+}
+
+.ftr {
+    /* background-color: pink; */
+    padding-top: 60px;
+    color: white;
+    padding-bottom: 60px;
+}
+
+
+.ftr-left {
+    width: 25%;
+    float: left;
+    /* background-color: red; */
+
+}
+
+.ftr h3 {
+    margin-bottom: 20px;
+}
+
+.ftr-left ul li {
+    padding: 2px;
+    list-style-type: none;
+}
+
+.ftr-left ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.ftr-left ul li a:hover {
+    color: #f9b116;
+}
+
+.ftr-middle {
+    width: 23%;
+    float: left;
+    margin-left: 20px;
+}
+
+.ftr-middle p {
+    color: white;
+}
+
+.bars-1 {
+    padding-top: 20px;
+}
+
+.bars-1 .fa {
+    padding: 7px;
+    color: white;
+    font-size: 25px;
+}
+
+.bars-1 .fa:hover {
+    color: #f9b116;
+}
+
+.ftr-right {
+    float: left;
+    margin-left: 100px;
+}
+
+.ftr-right input {
+    padding: 15px;
+    width: 300px;
+    margin-bottom: 20px;
+    color: white;
+    border: 1px solid grey;
+    background-color: #252525;
+}
+
+
+.ftr-right button {
+    padding: 15px;
+    width: 180px;
+    border: none;
+    background-color: #f9b116;
+    border-radius: 5px;
+}
+
+
+.ftr-right button:hover {
+    background-color: white;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width:1200px) {
+
+    html {
+        font-size: 20px;
+    }
+
+    .inner {
+        width: 90%;
+        /* background-color: aqua; */
+    }
+
+    .head {
+        /* background-color: blue; */
+    }
+
+    .head-1 {
+        width: 20%;
+        /* background-color: pink; */
+    }
+
+    .head-1 h1 {
+        font-size: 1rem;
+        /* background-color: red; */
+    }
+
+    .head-2 {
+        width: 75%;
+        margin-top: 0;
+        /* background-color:brown; */
+    }
+
+    .head-first {
+        float: right;
+    }
+
+    .head-2 ul li a {
+        width: 100%;
+        /* background-color: blue; */
+        padding: 15px;
+    }
+
+    .bars {
+        /* display: none; */
+    }
+
+    .banner {
+        margin-top: 40px;
+        width: 70%;
+    }
+
+    .banner h2 {
+        font-size: 2.2rem;
+    }
+
+    .banner h3 {
+        margin-top: 40px;
+        font-size: 0.6rem;
+    }
+
+    .banner button {
+        font-size: 0.5rem;
+    }
+
+
+    .box-1 {
+        width: 24%;
+        /* margin-left: 5px; */
+        /* padding: 30px; */
+    }
+
+
+    .box-2 {
+        width: 24%;
+        /* margin-left: 5px; */
+        /* padding: 20px; */
+    }
+
+
+    .box-3 {
+        width: 24%;
+        /* margin-left: 5px; */
+        /* padding: 20px; */
+    }
+
+    .box-4 {
+        width: 24%;
+        /* margin-left: 0px; */
+        /* padding: 20px; */
+    }
+
+    .btn-2 {
+        width: 32%;
+        /* background-color: red; */
+    }
+
+    .fifth-2 {
+        width: 100%;
+        /* background-color: red; */
+    }
+
+    .fifth .btn-2_left {
+        width: 48%;
+    }
+
+    .fifth .btn-2_right {
+        width: 48%;
+    }
+}
+
+
+
+
+/* 1200 media querry ends */
+
+
+
+/* 762 media querry  */
+
+
+@media only screen and (max-width:992px) {
+
+    html {
+        font-size: 20px;
+    }
+
+    .inner {
+        width: 95%;
+    }
+
+
+    .head-1 {
+        width: 30%;
+        /* background-color: red; */
+    }
+
+    .head-1 h1 {
+        /* padding-top: 15px; */
+        font-size: 1rem;
+        /* background-color:red; */
+    }
+
+    .head-2 {
+        width: 65%;
+        /* background-color: pink; */
+    }
+
+    .head-2 ul li a {
+
+        padding-left: 10px;
+        /* width: 100%; */
+    }
+
+
+    /* .head-first ul{
+        display: none;
+    } */
+
+    /* .bars{
+        display:block;
+        float: right;
+        color: grey;
+        text-align: center;
+        font-size: 1rem;
+        width: 50px;
+        border-radius: 5px;
+        padding: 5px;
+        background-color: white;
+    } */
+
+    .banner {
+        padding-top: 60px;
+        width: 60%;
+    }
+
+    .banner h2 {
+        margin-top: 20px;
+        font-size: 1.8rem;
+    }
+
+    .banner h3 {
+        margin-top: 10px;
+        font-size: 0.9rem;
+    }
+
+    .banner button {
+        font-size: 0.8rem;
+    }
+
+
+    .box-1 {
+        width: 49%;
+        margin-left: 0;
+    }
+
+    .box-2 {
+        width: 50%;
+        margin-left: 0;
+        margin-top: 0;
+    }
+
+
+
+    .box-3 {
+        width: 50%;
+        margin-left: 0;
+    }
+
+    .box-4 {
+        width: 50%;
+        margin-left: 0;
+    }
+
+
+    .third-left {
+        width: 48%;
+        text-align: center;
+    }
+
+    .third h2 {
+        font-size: 2rem;
+        margin-bottom: 0;
+    }
+
+    .third-left button {
+        margin-top: 20px;
+    }
+
+    .third-right {
+        margin-top: 20px;
+        width: 48%;
+    }
+
+
+    .fourth-left {
+        width: 100%;
+    }
+
+    .fourth-right {
+        text-align: center;
+        width: 100%;
+    }
+
+
+    .fifth-1 {
+        width: 100%;
+    }
+
+
+    .fifth-2 {
+        /* background-color: brown; */
+        width: 100%;
+    }
+
+    .btn-2 {
+        width: 60%;
+    }
+
+
+
+    .six-left {
+        width: 90%;
+        margin-left: 1.6rem;
+    }
+
+    .ftr-left {
+        width: 100%;
+    }
+
+    .ftr-left ul {
+        margin-bottom: 2rem;
+        width: 100%;
+        /* background-color: blue; */
+    }
+
+    .ftr-middle {
+        width: 60%;
+        margin-left: 0;
+        /* padding-top: 20px; */
+        float: none;
+        margin-bottom: 2rem;
+    }
+
+    .ftr-right {
+        width: 100%;
+        /* background-color: pink; */
+        float: none;
+        margin-left: 0;
+    }
+
+    .ftr-right input {
+        width: 80%;
+        padding: 0.8rem;
+    }
+}
+
+
+
+
+@media only screen and (max-width:768px) {
+
+    .inner{
+        width: 85%;
+    }
+    .head-1 {
+        width: 40%;
+    }
+
+    .head-1 h1 {
+        font-size: 1.8rem;
+        /* background-color: blue; */
+        padding-top: 8px;
+    }
+
+    .head-2 {
+        display: none;
+
+    }
+
+    .bars {
+        display: block;
+        float: right;
+        color: grey;
+        padding: 15px;
+        font-size: 1.5rem;
+        /* border: 1px solid grey; */
+    }
+
+    .third-left {
+        width: 100%;
+    }
+
+    .third-right{
+        width: 100%;
+    }
+}
+
+
+
+
+@media only screen and (max-width:576px) {
+
+    .inner {
+        width: 90%;
+    }
+
+    .head-1 {
+        width: 60%;
+        /* background-color: brown; */
+    }
+
+    .head-1 h1 {
+        width: 100%;
+        margin-top: 0;
+        font-size: 2rem;
+        /* background-color: red; */
+    }
+
+    .head-2 {
+        width: 20%;
+        /* background-color: blue; */
+    }
+
+    .head-2 .bars {
+        padding: 5px;
+        margin-top: 8px;
+        /* background-color: blue; */
+    }
+
+    .banner {
+        width: 80%;
+    }
+
+    .banner h2 {
+        margin-top: 10px;
+    }
+
+    .box-1 {
+        width: 100%;
+    }
+
+    .box-2 {
+        width: 100%;
+        margin-top: 55px;
+    }
+
+    .box-3 {
+        width: 100%;
+    }
+
+    .box-4 {
+        width: 100%;
+    }
+
+    .third h2 {
+        /* background-color: beige; */
+        width: 100%;
+        font-size: 1.5rem;
+    }
+
+    .third-left {
+        text-align: center;
+    }
+
+    .third-left button {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .fourth-2top1 {
+        width: 48;
+    }
+
+    .fifth-1 {
+        width: 100%;
+    }
+
+    .fifth-2 {
+        width: 100%;
+    }
+
+    .btn-2 {
+        width: 80%;
+    }
+
+
+
+}
+
+
+
+/* 576 ends here */
+
+
+/* 480 starts here */
+
+
+@media only screen and (max-width:480px) {
+
+    .inner {
+        width:80%;
+    }
+
+    .head-1 h1 {
+        margin: 10px;
+        font-size: 1.3rem;
+    }
+
+    .banner {
+        margin-top: 0;
+    }
+
+    .banner h3 {
+        margin-top: 0;
+        font-size: 0.8rem;
+        /* background-color: red; */
+    }
+
+    .bottom-1 {
+        width: 30%;
+    }
+
+    .box-1 {
+        width: 100%;
+        padding: 9px;
+        margin-bottom: 40px;
+    }
+
+    .box-2 {
+        width: 100%;
+        padding: 9px;
+    }
+
+    .box-3 {
+        width: 100%;
+        padding: 9px;
+    }
+
+    .box-4 {
+        width: 100%;
+        padding: 9px;
+    }
+
+
+    .btn-2_left {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .btn-2_right {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .fourth-right {
+        text-align: center;
+    }
+
+    .fifth{
+        padding: 0;
+    }
+
+    .fifth-2{
+        width: 100%;
+        margin: 0;
+        margin-top: 20px;
+        /* background-color: red; */
+    }
+
+
+    .btn-2_left{
+        width: 45%;
+        margin: 0px;
+    }
+
+    .btn-2_right{
+        width: 45%;
+        margin: 0px;
+    }
+
+    .btn-2_left button{
+        width: 150px;
+    }
+
+    .btn-2_right button{
+        width: 150px;
+    }
+
+    .six-left {
+        width: 80%;
+    }
+
+    form {
+        width: 100%;
+        margin-left: 0;
+    }
+
+
+}
